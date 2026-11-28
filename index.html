@@ -60,7 +60,7 @@
         <li><a href="#experience">Experience</a></li>
         <li><a href="#projects">Projects</a></li>
         <li><a href="#service">Service &amp; Honors</a></li>
-        <li><a href="assets/resume.pdf?v=2026-10" target="_blank" rel="noopener">CV</a></li>
+        <li><a href="assets/resume.pdf?v=2026-11" target="_blank" rel="noopener">CV</a></li>
       </ul>
       <button class="icon-btn theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark mode">
         <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg>
@@ -90,7 +90,7 @@
         <p>
           My research is mentored by
           <a href="https://amitsharma.in/" target="_blank" rel="noopener">Amit Sharma</a>,
-          <a href="https://www.microsoft.com/en-us/research/people/nagarajn/" target="_blank" rel="noopener">Nagarajan Natarajan</a>,
+          <a href="https://scholar.google.com/citations?user=ZBkUp20AAAAJ" target="_blank" rel="noopener">Nagarajan Natarajan</a>,
           <a href="https://people.iith.ac.in/vineethnb/" target="_blank" rel="noopener">Vineeth N. Balasubramanian</a>, and
           <a href="https://rakaposhi.eas.asu.edu/" target="_blank" rel="noopener">Subbarao Kambhampati</a>.
           Earlier, I worked on LLM-driven causal discovery at Sony Research India and on graph neural networks for
@@ -104,7 +104,7 @@
         <ul class="link-row" aria-label="Profiles">
           <li><a class="chip-link" href="mailto:vishak.bhat5@gmail.com">
             <svg viewBox="0 0 24 24" class="ic ic-stroke" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>Email</a></li>
-          <li><a class="chip-link" href="assets/resume.pdf?v=2026-10" target="_blank" rel="noopener">
+          <li><a class="chip-link" href="assets/resume.pdf?v=2026-11" target="_blank" rel="noopener">
             <svg viewBox="0 0 24 24" class="ic ic-stroke" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg>CV</a></li>
           <li><a class="chip-link" href="https://scholar.google.com/citations?user=MAqJcn0AAAAJ&amp;hl=en" target="_blank" rel="noopener">
             <svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M5.242 13.769 0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"/></svg>Google Scholar</a></li>
@@ -265,19 +265,21 @@
         </div>
         <div class="paper-body">
           <div class="venues">
-            <span class="venue venue-review">AAAI 2027 · Under review</span>
+            <span class="venue venue-review">arXiv 2026 · Under review</span>
           </div>
-          <h3 class="paper-title">Genesis: Towards Explainable Causal Discovery</h3>
-          <p class="authors"><span class="me">Vishak K Bhat</span>, Abhinav Thorat, Ravi Kumar Kolla, Niranjan Pedanekar</p>
+          <h3 class="paper-title"><a href="https://arxiv.org/abs/2608.03868" target="_blank" rel="noopener">GENESIS: Towards Explainable Causal Discovery</a></h3>
+          <p class="authors">Abhinav Thorat, Ravi Kumar Kolla, <span class="me">Vishak K Bhat</span>, Harsh Vardhan Singh Chauhan, Niranjan Pedanekar</p>
           <p class="tldr">
-            Statistical causal discovery leaves many edge directions <em>ambiguous</em>, while LLM-only discovery is hard to trust.
-            Genesis runs <strong>Partial Ancestral Graphs (PAGs)</strong> in parallel with <strong>LLM-guided search</strong>, so each
-            ambiguous edge is resolved with an explicit, human-readable reason. The result is a causal graph you can audit.
-            It builds on CausalOrder and LLM-CD and is benchmarked on Asia, Cancer, Earthquake, Child, and Survey.
+            Statistical causal discovery struggles in low-sample regimes, while LLM-assisted methods improve recovery but cannot
+            explain why an edge is kept or dropped. GENESIS reasons over <strong>three-node causal motifs</strong> (chains, forks, colliders)
+            and resolves every edge through an <strong>explicit source of evidence</strong>: a statistical test, Markov-blanket consistency,
+            or, only when data is not enough, a counterfactual LLM query. Every edge is traceable, and GENESIS outperforms statistical
+            methods on most benchmarks (Asia, Cancer, Child, Earthquake, Survey).
           </p>
           <p class="viz-note">The figure is an illustration on the Asia network. Hover over any edge after the animation to read its rationale.</p>
           <div class="paper-links">
-            <span class="btn-link disabled" aria-disabled="true">Paper coming soon</span>
+            <a class="btn-link" href="https://arxiv.org/abs/2608.03868" target="_blank" rel="noopener">arXiv</a>
+            <a class="btn-link" href="https://arxiv.org/pdf/2608.03868" target="_blank" rel="noopener">PDF</a>
           </div>
         </div>
       </article>
@@ -352,10 +354,11 @@
             </div>
             <p class="xp-mentor">Mentor: <a href="https://amitsharma.in/" target="_blank" rel="noopener">Amit Sharma</a></p>
             <ul class="xp-points">
-              <li>Designed and open-sourced <a href="https://github.com/microsoft/interwhen" target="_blank" rel="noopener">interwhen</a> (NeurIPS 2026). It verifies <em>intermediate</em> reasoning steps and steers the model toward the right answer, instead of checking only the final output.</li>
-              <li>Introduced <strong>asynchronous fork-and-verify</strong> reasoning. Verifiers run in parallel with the main LLM stream, adding negligible latency and keeping total tokens (verification included) comparable to CoT.</li>
-              <li>Outperforms Tree of Thoughts, Best-of-N, Generate-Test, and CoT on agentic benchmarks (τ²-bench, Agent-SafetyBench, VitaBench) and non-agentic ones (Maze, SpatialMap, ZebraLogic, VERINA), from 3B to frontier models.</li>
-              <li>Extended interwhen to <strong>early stopping</strong>, which halts reasoning once the model is confident and cuts inference cost.</li>
+              <li>Proposed <a href="https://github.com/microsoft/interwhen" target="_blank" rel="noopener">interwhen</a> (NeurIPS 2026, open-sourced), an <strong>asynchronous fork-and-verify</strong> framework that checks intermediate states and tool calls against deterministic, code-based verifiers built from the corpus, steering the model on violations with negligible latency at CoT-level token cost.</li>
+              <li>Built automatic verifier synthesis from natural-language policy documents, including a <strong>Lean 4</strong> variant that generates a formal specification, verifier code and machine-checked soundness proofs.</li>
+              <li>Raised Avg@4 on τ²-bench (telecom) from <strong>32% to 87%</strong> with Qwen3-30B-A3B and no training, with significant gains on Maze, SpatialMap, ZebraLogic, VERINA, Agent-SafetyBench, VitaBench, OfficeQA Pro v2, AutomationBench, Handbook.md, JobBench and Harvey.</li>
+              <li>Proposed <strong>k-Stable Answer</strong> early stopping, halting once the answer is unchanged across k checks; cut up to 55% of tokens without accuracy loss, beating DEER and EAT in 11 of 15 settings.</li>
+              <li>Currently developing <strong>invariant learning</strong>: contrasting passing and failing rollouts on a task's training split to extract properties that are enforced at test time.</li>
             </ul>
             <ul class="tag-list small"><li>LLM reasoning</li><li>Test-time scaling</li><li>Verification</li><li>Agents</li><li>Open source</li></ul>
           </div>
@@ -372,10 +375,10 @@
               <div class="xp-meta"><time>Jun 2025 – Nov 2025</time></div>
             </div>
             <ul class="xp-points">
-              <li>Built <a href="#paper-genesis">Genesis</a>, an explainable, LLM-driven causal discovery framework that improves on CausalOrder and LLM-CD.</li>
-              <li>Ran Partial Ancestral Graphs (PAGs) in parallel with LLM-guided search, benchmarked on Asia, Cancer, Earthquake, Child, and Survey.</li>
+              <li>Co-developed <a href="#paper-genesis">GENESIS</a>, which combines LLM domain knowledge with statistical causal discovery by reasoning over three-node causal motifs.</li>
+              <li>Every edge is backed by auditable evidence (100% decision traceability), with near-zero SHD on Earthquake and Cancer and gains over statistical baselines on most benchmarks.</li>
             </ul>
-            <ul class="tag-list small"><li>Causal discovery</li><li>LLMs</li><li>PAG</li></ul>
+            <ul class="tag-list small"><li>Causal discovery</li><li>LLMs</li><li>Explainability</li></ul>
           </div>
         </li>
 
